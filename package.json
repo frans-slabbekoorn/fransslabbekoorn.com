@@ -1,7 +1,7 @@
 {
     "name": "fransslabbekoorn.com",
     "version": "1.0.0",
-    "packageManager": "pnpm@12.29.0",
+    "packageManager": "pnpm@12.30.1",
     "scripts": {
         "dev": "next dev",
         "build": "next build",
@@ -19,17 +19,17 @@
         "classnames": "^2.5.1",
         "eyes-next": "^0.3.1",
         "gsap": "^3.15.1",
-        "next": "^16.5.1",
+        "next": "^16.5.3",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
         "scss-partials": "^1.4.0",
         "uuid": "^14.0.3"
     },
     "devDependencies": {
-        "@next/eslint-plugin-next": "^16.5.1",
-        "@playwright/test": "^1.66.0",
+        "@next/eslint-plugin-next": "^16.5.3",
+        "@playwright/test": "^1.66.1",
         "@types/node": "26.6.12",
-        "@types/react": "19.3.3",
+        "@types/react": "19.3.4",
         "@types/react-dom": "^19.3.0",
         "@types/uuid": "^11.0.0",
         "autoprefixer": "^10.7.1",

@@ -202,8 +202,8 @@ importers:
         specifier: ^2.5.1
         version: 2.5.1
       eyes-next:
-        specifier: ^0.3.1
-        version: 0.3.1(next@16.5.3(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0))(react@19.3.1)
+        specifier: ^0.9.0
+        version: 0.9.0(next@16.5.3(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0))(react@19.3.1)
       gsap:
         specifier: ^3.15.1
         version: 3.15.1
@@ -1253,19 +1253,19 @@ packages:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
 
-  eyes-next@0.3.1:
-    resolution: {integrity: sha512-fLzM8lrE9lFsiv11ShfRncgBdEye1Fywcx7bbrFT/OXFjdhK703kY/Sb38FYE0M6vaYirPfflJaZrvdhXRK1Nw==}
+  eyes-next@0.9.0:
+    resolution: {integrity: sha512-eoj1JfqvCVCRlx6QAjfEPki4nCl7k0o3NPFvxY0RUwN0yAeHhSLcgPhRYBc1XEJ/ErYz22MLwJFSbUPlJyNd8w==}
     peerDependencies:
       next: '>=14'
       react: '>=18'
 
-  eyes-react@0.3.1:
-    resolution: {integrity: sha512-CoZmZvRP4h/+ztT48e5C2YJuQYg3RVtzJX52bJttnVt8u4JL63DSFqhf1OGD78i3lxlv6zYULdho3FbaYym2Ug==}
+  eyes-react@0.9.0:
+    resolution: {integrity: sha512-6aMZxHtSnGLUZVRdCL+kyGX3Ww1YedL/U4iSyIdF/pLXYJjfciEmjkJpckI90U8lB4K/ifKAEGb3PwP0SqV3OA==}
     peerDependencies:
       react: '>=18'
 
-  eyes-types@0.3.1:
-    resolution: {integrity: sha512-JxXcep9FMAIpk0sJkIDUyZF97cBf+BDg1CRZhEmUfC058s5kIKdEGuSn+9F7IZmHfq21tnUhoKunXT31t8AjsQ==}
+  eyes-types@0.9.0:
+    resolution: {integrity: sha512-p65HOaDhNMvb+6Z+TTu7AxyAJCfqj4hYC7WTbk/clSSKD1IpqH0sxhJqUoEQM6iwsXzJmvgsjyCXnwLL+KEc6w==}
 
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
@@ -3209,18 +3209,18 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  eyes-next@0.3.1(next@16.5.3(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0))(react@19.3.1):
+  eyes-next@0.9.0(next@16.5.3(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0))(react@19.3.1):
     dependencies:
-      eyes-react: 0.3.1(react@19.3.1)
+      eyes-react: 0.9.0(react@19.3.1)
       next: 16.5.3(@playwright/test@1.66.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
       react: 19.3.1
 
-  eyes-react@0.3.1(react@19.3.1):
+  eyes-react@0.9.0(react@19.3.1):
     dependencies:
-      eyes-types: 0.3.1
+      eyes-types: 0.9.0
       react: 19.3.1
 
-  eyes-types@0.3.1: {}
+  eyes-types@0.9.0: {}
 
   fast-deep-equal@3.1.3: {}
 
